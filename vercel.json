@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd oxedu.ai && npm install && npm run build",
+  "outputDirectory": "oxedu.ai/.next",
+  "installCommand": "cd oxedu.ai && npm install"
+}
+
