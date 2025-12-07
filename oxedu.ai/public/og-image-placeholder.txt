@@ -1,0 +1,21 @@
+OG Image Placeholder
+
+To create the og-image.png (1200x630px) for social sharing:
+
+1. Use a design tool (Figma, Canva, Photoshop) or online tool
+2. Include:
+   - OXEDU logo (centered or top-left)
+   - Headline: "OXEDU AI Educational Agents"
+   - Subtext: "AI-powered education platform with emotional recognition"
+   - Purple gradient background matching the site design
+3. Save as og-image.png in the public/ folder
+4. Recommended dimensions: 1200x630px (Facebook/LinkedIn standard)
+
+Alternatively, you can use a service like:
+- https://www.opengraph.xyz/
+- https://og-image.vercel.app/
+
+Or generate programmatically using:
+- @vercel/og (Next.js ImageResponse API)
+- react-og-image
+
